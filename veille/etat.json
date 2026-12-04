@@ -2,13 +2,13 @@
  "sources": {
   "ffn-cotation-csv": {
    "echecs": 0,
-   "derniere_lecture": "2026-11-24T20:42:40+00:00",
+   "derniere_lecture": "2026-12-04T06:43:07+00:00",
    "empreinte": "cf77a2c4a3d536908e5ad3b24a93088874c7ba1c51d4b37a0006f27f0eb83904",
    "depuis": "2026-11-24T20:42:40+00:00"
   },
   "ffn-outils-informatique": {
    "echecs": 0,
-   "derniere_lecture": "2026-11-24T20:42:41+00:00",
+   "derniere_lecture": "2026-12-04T06:43:07+00:00",
    "empreinte": "882c4dd640ac175ac927f31961790eb230cd7af8bead7de64b90ea5965d5cc07",
    "depuis": "2026-11-24T20:42:41+00:00",
    "liens": [
@@ -32,28 +32,29 @@
   },
   "ffn-liste-epreuves": {
    "echecs": 0,
-   "derniere_lecture": "2026-11-24T20:42:41+00:00",
+   "derniere_lecture": "2026-12-04T06:43:08+00:00",
    "empreinte": "e50f289a82abcc506aefc136337a7d6bc4b530262a7086d24e53a7e8f14fb3c0",
    "depuis": "2026-11-24T20:42:41+00:00"
   },
   "ffn-coef-maitres": {
    "echecs": 0,
-   "derniere_lecture": "2026-11-24T20:42:41+00:00",
+   "derniere_lecture": "2026-12-04T06:43:08+00:00",
    "empreinte": "d5c1857ad50d693e9138d5f62b1200ef6d545827882583fb66d736382bcac6b3",
    "depuis": "2026-11-24T20:42:41+00:00"
   },
   "ffn-coef-maitres-mixtes": {
    "echecs": 0,
-   "derniere_lecture": "2026-11-24T20:42:41+00:00",
+   "derniere_lecture": "2026-12-04T06:43:08+00:00",
    "empreinte": "d17687dc9a951e28da82e5d34e0ac3d06a2c4b93c6af79ec26a1ba47399bfadd",
    "depuis": "2026-11-24T20:42:41+00:00"
   },
   "ffn-reglements-maitres": {
-   "echecs": 1
+   "echecs": 2,
+   "derniere_erreur": "2026-12-04T06:43:08+00:00 : HTTP Error 403: Forbidden"
   },
   "wa-points": {
    "echecs": 0,
-   "derniere_lecture": "2026-11-24T20:42:42+00:00",
+   "derniere_lecture": "2026-12-04T06:43:09+00:00",
    "empreinte": "bebaeddbdcb02d9be9dee5413f9d7ee1e2f40438335e40920a739def583c44ed",
    "depuis": "2026-11-24T20:42:42+00:00",
    "liens": [
@@ -67,8 +68,9 @@
    ]
   },
   "ffn-reglements-course": {
-   "echecs": 1
+   "echecs": 2,
+   "derniere_erreur": "2026-12-04T06:43:09+00:00 : HTTP Error 403: Forbidden"
   }
  },
- "derniere_execution": "2026-11-24T20:42:43+00:00"
+ "derniere_execution": "2026-12-04T06:43:09+00:00"
 }
